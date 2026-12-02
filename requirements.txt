@@ -1,0 +1,4 @@
+opencv-python==5.1.0.95
+rapidocr-onnxruntime==1.4.4
+pygrabber==0.2
+Pillow>=10

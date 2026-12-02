@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+dist/
+build/
+*.log
+*.mp4
+!/demo-web.mp4
+.env
+.env.*
